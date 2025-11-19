@@ -1,0 +1,8 @@
+{
+  "name": "Copy of SnapBase - Visual Knowledge Keeper",
+  "description": "A personal knowledge base that converts social media screenshots into structured articles using Gemini AI. Capture, analyze, and store knowledge from any platform.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
